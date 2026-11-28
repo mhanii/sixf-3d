@@ -1,0 +1,15 @@
+# Stage 2 placeholder config.
+# No trainer reads this file yet. The head will consume Stage 1 UNet features.
+
+stage: 2
+
+features:
+  source: stage1_unet_intermediate
+
+recon_head:
+  name: placeholder
+
+train:
+  batch_size: 1
+  learning_rate: 1.0e-4
+  max_steps: 0

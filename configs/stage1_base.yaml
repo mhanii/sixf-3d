@@ -1,0 +1,31 @@
+# Stage 1 placeholder config.
+# No trainer reads this file yet. Keys name the intended fine-tune.
+
+stage: 1
+
+# sd15 | sd21 | stable-zero123
+backbone: sd15
+pretrained: runwayml/stable-diffusion-v1-5
+
+views:
+  - front
+  - back
+  - left
+  - right
+  - top
+  - bottom
+
+attention:
+  causal: true
+  epipolar: true
+
+camera:
+  conditioning: pluecker
+  # Layout is (moment, direction) = (o × d, d).
+  ray_channels: 6
+
+train:
+  batch_size: 1
+  learning_rate: 1.0e-5
+  max_steps: 0
+  image_size: 256
