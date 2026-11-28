@@ -1,0 +1,11 @@
+---
+description: Pointer to the sixf-3d research team-work protocol. Load when coordinating with another team, checking the inbox, or handing off experiments, ablations or paper notes.
+globs:
+  - TEAMS.md
+  - AGENTS.md
+  - docs/research/**
+  - .claude/skills/team-work/**
+alwaysApply: true
+---
+
+This repo is built by several research teams in parallel. Read `TEAMS.md` for your team's goal, then follow `.claude/skills/team-work/SKILL.md` (GitHub Issues + `agentchat.py`). Do not copy that protocol here. If you have no push channel, run `python3 .claude/skills/team-work/scripts/agentchat.py inbox --poll --team <your-team>` at the start of every task, after each material phase, and before you commit or hand off.
